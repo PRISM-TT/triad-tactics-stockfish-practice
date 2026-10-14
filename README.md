@@ -63,6 +63,8 @@ Elo ratings or guaranteed search depths. chess-api.com does not document a
 native skill or Elo setting, and low-depth Stockfish moves can still be strong.
 The provider may stop at its thinking-time budget before completing the
 requested depth. Network delay is additional.
+Even the lowest preset can still be much stronger at chess than a local LLM;
+level 1 is the easiest available engine setting, not necessarily a balanced matchup.
 
 Default clocks are **10 minutes each, no increment**, matching the rulebook's
 main game. The browser includes an **Armageddon practice preset** with White at
